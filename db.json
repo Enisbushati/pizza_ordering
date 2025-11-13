@@ -1,0 +1,16 @@
+[
+    {
+        "name": "Enis",
+        "size": "Medium",
+        "toppings": [],
+        "price": 110
+    },
+    {
+        "name": "Enis",
+        "size": "Medium",
+        "toppings": [
+            "Vegetables"
+        ],
+        "price": 135
+    }
+]
